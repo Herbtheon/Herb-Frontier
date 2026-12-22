@@ -14,6 +14,7 @@
     - state: icon_decor_base_glasses_01
       map: [ "glasses_decor" ]
       shader: unshaded
+    - type: CatWearable
   - type: Clothing
     sprite: _NF/Clothing/Eyes/Glasses/punk_glasses.rsi
     clothingVisuals:
@@ -83,3 +84,4 @@
     - Inorganic
     - Silicon
     - Biological
+  - type: CatWearable

@@ -8,6 +8,7 @@
     sprite: _NF/Clothing/Eyes/Hud/nfsd_hud.rsi
   - type: Clothing
     sprite: _NF/Clothing/Eyes/Hud/nfsd_hud.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingEyesBase
@@ -20,6 +21,7 @@
   - type: Clothing
     sprite: _NF/Clothing/Eyes/Hud/mail.rsi
   - type: ShowJobIcons
+  - type: CatWearable
 
 - type: entity
   parent: [ClothingEyesHudMedical, ClothingEyesHudNfsd]
@@ -34,6 +36,7 @@
   - type: Construction
     graph: HudMedSec
     node: medsecHud
+  - type: CatWearable
 
 - type: entity
   parent: ClothingEyesHudSecurity
@@ -45,6 +48,7 @@
     sprite: _NF/Clothing/Eyes/Hud/nfsd_patch.rsi
   - type: Clothing
     sprite: _NF/Clothing/Eyes/Hud/nfsd_patch.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingEyesHudSecurity
@@ -55,3 +59,4 @@
   - type: ShowHealthBars
     damageContainers:
     - Biological
+  - type: CatWearable

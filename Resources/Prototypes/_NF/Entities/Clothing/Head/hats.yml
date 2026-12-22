@@ -9,6 +9,7 @@
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/bounty_hunter_hat.rsi
   - type: HamsterWearable
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -20,6 +21,7 @@
     sprite: _NF/Clothing/Head/Hats/pilgrim_hat.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/pilgrim_hat.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -42,6 +44,7 @@
     sprite: _NF/Clothing/Head/Hats/cardinal_hat.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/cardinal_hat.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -53,6 +56,7 @@
     sprite: _NF/Clothing/Head/Hats/witch_hunter_hat.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/witch_hunter_hat.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -64,6 +68,7 @@
     sprite: _NF/Clothing/Head/Hats/bishop_mitre.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/bishop_mitre.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -75,6 +80,7 @@
     sprite: _NF/Clothing/Head/Hats/kippah.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/kippah.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -87,6 +93,7 @@
     sprite: _NF/Clothing/Head/Hoods/cardinal_hood.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hoods/cardinal_hood.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -102,6 +109,7 @@
     spawned:
     - id: MaterialCardboard1
       amount: 1
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -116,6 +124,7 @@
   - type: HideLayerClothing
     slots:
     - Hair
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -127,6 +136,7 @@
     sprite: _NF/Clothing/Head/Hats/pirate_hat.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/pirate_hat.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -138,6 +148,7 @@
     sprite: _NF/Clothing/Head/Hats/pirate_hat_luffy.rsi
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/pirate_hat_luffy.rsi
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadBaseButcherable
@@ -254,6 +265,7 @@
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/sr_cap.rsi
   - type: HamsterWearable
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadHatHopcap
@@ -278,6 +290,7 @@
   - type: Clothing
     sprite: _NF/Clothing/Head/Hats/stc_cap.rsi
   - type: HamsterWearable
+  - type: CatWearable
 
 - type: entity
   parent: ClothingHeadHatBeretHoS

@@ -2,7 +2,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from tgstation closed pull at https://github.com/tgstation/tgstation/pull/66796 and modified by emisse for ss14",
+  "copyright": "Taken from tgstation closed pull at https://github.com/tgstation/tgstation/pull/66796 and modified by emisse for ss14, cat variant edited by Herbtheon for Frontier (GitHub/Discord)",
   "size": {
     "x": 32,
     "y": 32
@@ -13,6 +13,10 @@
     },
     {
       "name": "equipped-HELMET",
+      "directions": 4
+    },
+    {
+      "name": "equipped-HELMET-cat",
       "directions": 4
     },
     {

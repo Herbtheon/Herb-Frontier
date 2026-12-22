@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-NC-SA-4.0",
-    "copyright": "Created by GentleButter for Frontier Station",
+    "copyright": "Created by GentleButter for Frontier Station, cat variant edited by Herbtheon (GitHub/Discord)",
     "size": {
         "x": 32,
         "y": 32
@@ -16,6 +16,10 @@
         },
         {
             "name": "equipped-HELMET-hamster",
+            "directions": 4
+        },
+        {
+            "name": "equipped-HELMET-cat",
             "directions": 4
         }
     ]
